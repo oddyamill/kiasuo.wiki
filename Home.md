@@ -1,1 +1,1 @@
-Welcome to the kiasuo wiki!
+**[Дневник](https://t.me/kiasuoRobot)** — это бот, который помогает получать оценки и расписание прямо в Telegram
